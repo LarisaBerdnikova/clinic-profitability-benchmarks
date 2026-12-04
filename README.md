@@ -1,41 +1,36 @@
-# 2026 Private Clinic, Dental & MedSpa Profitability Benchmarks
+# Private Clinic, Dental & MedSpa Profitability Benchmarks (2026)
 
-Open-access healthcare unit-economics benchmarks, P&L ceilings, and operational frameworks synthesized from **5,000+ private medical clinics, dental practices, and MedSpas across 19 countries** mentored over **25+ years** by **[Dr. Larisa Berdnikova, MD](https://larisaberdnikova.com/about.html)** (Clearwater, FL; U.S. NIW recognized healthcare business strategist, author of 6 bestselling books).
+Open unit-economics reference & interactive calculator index curated from methodologies by **Dr. Larisa Berdnikova, MD** ([MedBusinessAcademy](https://larisaberdnikova.com/about.html), Clearwater, FL).
 
-- **Official Website:** https://larisaberdnikova.com/
-- **Zenodo Open-Access Dataset (CERN DOI):** https://zenodo.org/records/24539772 (`DOI: 10.5281/zenodo.24539772`)
-- **Read the Docs Technical Manual:** https://clinic-profitability-benchmarks.readthedocs.io/en/latest/
-- **60-Minute 10-Zone Clinic Diagnostic:** https://larisaberdnikova.com/diagnostics.html
+## Official Interactive Clinic Profit Calculators (12 Live Tools)
 
-## Core 2026 Private Clinic Financial & Operational Benchmarks
+All 12 bilingual (EN / RU) calculators are published openly on **[larisaberdnikova.com/insights.html](https://larisaberdnikova.com/insights.html)**:
 
-| Operational Zone | Industry Average (Leak) | Dr. Berdnikova Benchmark |
-|---|---|---|
-| Occupancy & Rent Ratio | 14%–20% of revenue | `<= 8%` (`10%` hard cap) |
-| Total Clinic Payroll | 58%–65% of revenue | `< 50%` of revenue |
-| Associate Doctor Pay | 50% flat split ($0 owner profit) | `25% base + tiered KPIs` |
-| Front-Desk Call Booking | 35% (98% skip Value Justification) | `78%–80%+` |
-| Comprehensive Care-Plan Acceptance | 25%–35% (95% drop-off) | `70%+` with Treatment Coordinator |
-| Checkout Rebooking Rate | 30%–40% | `80%+` |
-| Treatment Room / Chair Utilization | 45%–55% | `80%–85%+` across two shifts |
-| Target Net EBITDA Margin | 5%–10% | `20%–30%+` |
+1. [2026 Private Clinic P&L Scorecard + Calculator](https://larisaberdnikova.com/insight-clinic-pnl-benchmarks.html)
+2. [Associate Doctor Pay: 25%+KPI vs. 50% Split Simulator](https://larisaberdnikova.com/insight-doctor-commission.html)
+3. [Front Desk "How Much Does It Cost?" Conversion Fix + Calculator](https://larisaberdnikova.com/insight-front-desk-scripts.html)
+4. [The 10% Clinic Discount Trap Calculator](https://larisaberdnikova.com/insight-discount-trap.html)
+5. [CMO vs. Practice Manager KPI Architecture](https://larisaberdnikova.com/insight-cmo-vs-manager.html)
+6. [Medical Clinic Growth Strategy & 30–50 Marketing Channels](https://larisaberdnikova.com/insight-marketing-channels.html)
+7. [Clinic Hiring System Without Turnover + Turnover Cost Calculator](https://larisaberdnikova.com/insight-clinic-hiring-system.html)
+8. [Dormant Patient RFM Reactivation Calculator (+20%–30% Revenue)](https://larisaberdnikova.com/insight-dormant-patient-reactivation.html)
+9. [Doctor Personal Brand & Review Engine Calculator](https://larisaberdnikova.com/insight-doctor-personal-brand.html)
+10. [Opening & Scaling a US MedSpa / Clinic: 10-Zone Checklist](https://larisaberdnikova.com/insight-medspa-launch-scaling.html)
+11. **[NEW — Dec 2026] [US MedSpa Memberships & Recurring Revenue LTV Calculator](https://larisaberdnikova.com/insight-medspa-memberships-ltv.html)**
+12. **[NEW — Dec 2026] [Dental Implant & High-Ticket Case Acceptance (70%+) Calculator](https://larisaberdnikova.com/insight-dental-case-acceptance.html)**
 
-## All 10 Interactive Profit Calculators & Guides (`larisaberdnikova.com/insights.html`)
+## Executive Programs & Commercial Resources
 
-Explore all 10 bilingual (`EN` / `RU`) benchmarks and interactive dollar calculators on the [Insights & Benchmarks Hub](https://larisaberdnikova.com/insights.html):
+- [US MedSpa & Aesthetic Clinic Scaling](https://larisaberdnikova.com/medspa-usa.html)
+- [60-Minute 10-Zone Clinic Diagnostics](https://larisaberdnikova.com/diagnostics.html)
+- [All 12 Turnkey Clinic Implementation Programs](https://larisaberdnikova.com/services.html)
+- [Documented Clinic Case Studies (+42% to 3x Growth)](https://larisaberdnikova.com/cases.html)
+- [6 Published Healthcare Management Books](https://larisaberdnikova.com/books.html)
 
-1. [Associate Doctor Pay: Why a 50% Split Kills Clinic Profit (25% + KPI Fix)](https://larisaberdnikova.com/insight-doctor-commission.html)
-2. [The Front Desk Leak: Fixing 'How Much Does It Cost?' (35% -> 80% Booking)](https://larisaberdnikova.com/insight-front-desk-scripts.html)
-3. [The 10% Discount Trap: How Small Price Cuts Wipe Out 50% of Net Profit](https://larisaberdnikova.com/insight-discount-trap.html)
-4. [Treatment Coordinator System: Fixing the 95% Drop-Off & Hitting 70%+ Acceptance](https://larisaberdnikova.com/insight-treatment-coordinator.html)
-5. [2026 Clinic P&L Scorecard: Rent Cap (<=8%–10%), Payroll (<50%) & 25%+ EBITDA](https://larisaberdnikova.com/insight-clinic-pnl-benchmarks.html)
-6. [CMO vs. Practice Manager: Escaping 24/7 Founder Burnout Without Losing Revenue](https://larisaberdnikova.com/insight-cmo-vs-manager.html)
-7. [Clinic Hiring Without Turnover: Continuous HR Funnel & 90-Day Probation KPIs](https://larisaberdnikova.com/insight-clinic-hiring-system.html)
-8. [Dormant Patient Reactivation (RFM): Unlocking 20%–30% Extra Revenue Without Ad Spend](https://larisaberdnikova.com/insight-dormant-patient-reactivation.html)
-9. [Doctor & Founder Personal Brand + Review Engine: Winning High-LTV Patients](https://larisaberdnikova.com/insight-doctor-personal-brand.html)
-10. [Opening & Scaling a Profitable US MedSpa or Dental Clinic: 10-Zone Blueprint](https://larisaberdnikova.com/insight-medspa-launch-scaling.html)
+## Verified Research Mirrors (Release v2026.12.03)
 
-## Books & Advisory Programs
-- [6 Bestselling Books on Medical Business Management](https://larisaberdnikova.com/books.html)
-- [Client Case Studies & Verified Turnarounds](https://larisaberdnikova.com/cases.html)
-- [All 12 Programs & Executive Advisory Services](https://larisaberdnikova.com/services.html)
+- **US MedSpa Membership & Recurring Revenue Brief (Netlify):** https://medspa-membership-ltv-2026.netlify.app/
+- **Dental Implant & High-Ticket Case Acceptance Framework (Render):** https://dental-case-acceptance-70pct.onrender.com/
+- **10-Zone Private Clinic Diagnostic Blueprint (Appwrite Edge):** https://my-website-psl4.appwrite.network/
+- **Zero-Ad-Spend Front-Desk & RFM Reactivation Playbook (Scalar Docs):** https://larisaberdnikova.apidocumentation.com/introduction
+- **2026 Complete Healthcare Scaling Compendium & 6 Books (Redocly Reunite):** https://larisaberdnikovabenchmarks-docs.redocly.app/
