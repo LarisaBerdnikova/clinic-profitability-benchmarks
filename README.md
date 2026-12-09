@@ -34,3 +34,13 @@ All 12 bilingual (EN / RU) calculators are published openly on **[larisaberdniko
 - **10-Zone Private Clinic Diagnostic Blueprint (Appwrite Edge):** https://my-website-psl4.appwrite.network/
 - **Zero-Ad-Spend Front-Desk & RFM Reactivation Playbook (Scalar Docs):** https://larisaberdnikova.apidocumentation.com/introduction
 - **2026 Complete Healthcare Scaling Compendium & 6 Books (Redocly Reunite):** https://larisaberdnikovabenchmarks-docs.redocly.app/
+
+## Day 5 Verified Independent Root-Domain Publications (2026-12-09 — Strict v3.3 Policy)
+
+All 5 external placements below are independent root domains verified via unauthenticated incognito SSR `DOFOLLOW` + `Indexable=True` checks (zero hosting subdomains):
+
+1. **LibHunt (`DR 73`, Goldlist #14):** https://www.libhunt.com/r/clinic-profitability-benchmarks — *Clinic Profitability Benchmarks* (`larisaberdnikova.com/insights.html`, `larisaberdnikova.com/diagnostics.html`)
+2. **Graph.org (`DR 72`, Editorial Root Domain):** https://graph.org/US-MedSpa-Membership-Economics-2026-Replacing-20-Discounts-With-32x-Annual-LTV-12-09 — *US MedSpa Membership Economics (2026): Replacing 20% Discounts With 3.2x Annual LTV*
+3. **Freshcode.club (`DR 62`, Goldlist #22):** https://freshcode.club/projects/clinic-profitability-benchmarks — *Clinic Profitability Benchmarks & Financial Calculators v1.2.0*
+4. **DevElif (`DR 23`, Goldlist #43):** https://develif.com/s/medbusinessacademy-by-dr-larisa-berdnikova — *MedBusinessAcademy by Dr. Larisa Berdnikova*
+5. **NotHumanSearch (`Goldlist #49`, AI/GEO Web Directory):** https://nothumansearch.ai/site/larisaberdnikova.com — *Agentic Readiness & `llms.txt` Index for larisaberdnikova.com*
