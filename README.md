@@ -44,3 +44,17 @@ All 5 external placements below are independent root domains verified via unauth
 3. **Freshcode.club (`DR 62`, Goldlist #22):** https://freshcode.club/projects/clinic-profitability-benchmarks — *Clinic Profitability Benchmarks & Financial Calculators v1.2.0*
 4. **DevElif (`DR 23`, Goldlist #43):** https://develif.com/s/medbusinessacademy-by-dr-larisa-berdnikova — *MedBusinessAcademy by Dr. Larisa Berdnikova*
 5. **NotHumanSearch (`Goldlist #49`, AI/GEO Web Directory):** https://nothumansearch.ai/site/larisaberdnikova.com — *Agentic Readiness & `llms.txt` Index for larisaberdnikova.com*
+
+## Day 6 Verified Root-Domain Publications & Indexing Bridge (2026-12-09 / 2026-12-10)
+
+All 5 independent Tier-1 root-domain placements below passed unauthenticated HTTP 200, SSR `DOFOLLOW`, and `Indexable=True` verification:
+
+1. **Vocal.media (DR 83 — Author Hub):** [Dr. Larisa Berdnikova, MD — Official Author Profile](https://vocal.media/authors/dr-larisa-berdnikova-md)
+2. **Teletype.in (DR 79 — Russian Editorial Article):** [Экономика частной клиники и стоматологии (2026): как выйти на 25% EBITDA без демпинга и текучки врачей](https://teletype.in/@larisaberdnikova/5e76K2j-lnW)
+3. **AuthorsDen (DR 62 — English Editorial Article):** [Dental Implant Case Acceptance (70%+): 5-Step Ethical Consult Framework](https://www.authorsden.com/visit/viewarticle.asp?id=85515)
+4. **AZN8 Directory (DR 30 — Verified Maker Listing):** [MedBusinessAcademy by Dr. Larisa Berdnikova](https://azn8.com/listing/medbusinessacademy-by-dr-larisa-berdnikova)
+5. **CoolPot Business Stories (DR 29 — Editorial Story):** [Private Medical & Dental Clinic P&L Benchmarks (2026): Reaching 25% EBITDA Without Discounting](https://coolpot.com/story/business/private-medical-dental-clinic-pl-benchmarks-2026-reaching-25-ebitda-without-discounting)
+
+### Bonus Editorial Publications & Academic Citations
+- **DEV Community (DR 92 — Technical Unit-Economics Article):** [Modeling Private Clinic Unit Economics in JavaScript: Front-Desk Conversion & No-Show Revenue Leak](https://dev.to/larisaberdnikova/modeling-private-clinic-unit-economics-in-javascript-front-desk-conversion-no-show-revenue-leak-58fo)
+- **Harvard Dataverse (DR 93 `.edu` — Collection & Pending DOI `10.7910/DVN/JJDSDR`):** [MedBusinessAcademy Dataverse Collection](https://dataverse.harvard.edu/dataverse/medbusinessacademy)
